@@ -1,1 +1,1 @@
-# Minus-and-Plus-Caculator-script-for-Python
+This script is only compatiable with Python
